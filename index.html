@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jannatul Ferdous | Personal Portfolio</title>
+    <meta name="description" content="Welcome to Jannatul Ferdous's personal portfolio.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">Jannatul.</a>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Jannatul Ferdous</span></h1>
+
+                <h2>Creative Mind | Passionate Learner</h2>
+
+                <p class="hero-description">
+                    I love learning new things, exploring creativity
+                    and turning ideas into meaningful work.
+                    Welcome to my personal space!
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="primary-btn">
+                        Explore My Work
+                    </a>
+
+                    <a href="#contact" class="secondary-btn">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="profile-image">
+                    <img src="profile.png" alt="Jannatul Ferdous">
+                </div>
+                <p>Jannatul Ferdous</p>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about">
+            <p class="eyebrow">GET TO KNOW ME</p>
+
+            <h2>About Me</h2>
+
+            <div class="about-content">
+                <p>
+                    Hi! I'm Jannatul Ferdous.
+
+                    I am a curious and creative person who enjoys
+                    learning, exploring new ideas and improving
+                    my skills.
+
+                    I believe every day is an opportunity to grow.
+                    This portfolio represents my journey,
+                    interests and achievements.
+                </p>
+
+                <div class="about-details">
+                    <div>
+                        <strong>Name:</strong>
+                        <span>Jannatul Ferdous</span>
+                    </div>
+
+                    <div>
+                        <strong>Profession:</strong>
+                        <span>Student</span>
+                    </div>
+
+                    <div>
+                        <strong>Location:</strong>
+                        <span>Rampal ,Cumilla Cantonment ,Cumilla ,Bangladesh</span>
+                    </div>
+
+                    <div>
+                        <strong>Interests:</strong>
+                        <span>Creativity & Learning</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills section">
+            <div class="section-heading">
+                <span class="section-subtitle">WHAT I CAN DO</span>
+                <h2>My Skills</h2>
+                <p>My creative abilities and skills I am developing.</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-icon">🎨</span>
+                    <h3>Creative Crafting</h3>
+                    <p>Creating beautiful handmade and creative items.</p>
+                    <span class="skill-status">My Creative Skill</span>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">💻</span>
+                    <h3>HTML & CSS</h3>
+                    <p>Learning to build attractive and responsive websites.</p>
+                    <span class="skill-status">Currently Learning</span>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">🛍️</span>
+                    <h3>Online Business</h3>
+                    <p>Managing and growing my online business, Shokher Ghor.</p>
+                    <span class="skill-status">Business Experience</span>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">✨</span>
+                    <h3>Creative Design</h3>
+                    <p>Exploring creative ideas and visual presentation.</p>
+                    <span class="skill-status">Creative Interest</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects section">
+            <div class="section-heading">
+                <span class="section-subtitle">MY WORK</span>
+                <h2>My Projects</h2>
+                <p>A collection of my creative work and learning journey.</p>
+            </div>
+
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+                <button class="filter-btn" data-filter="crafting">Crafting</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+            </div>
+            <div class="projects-grid">
+                <!-- PROJECT 01: E-COMMERCE -->
+                <div class="project-card" data-category="web">
+                    <div class="project-visual">🛒</div>
+
+                    <div class="project-info">
+                        <span>FULL-STACK WEB DEVELOPMENT</span>
+                        <h3>E-commerce Website</h3>
+
+                        <p>
+                            A dynamic online shopping website built
+                            with Python and Django, featuring product
+                            management, user authentication, shopping
+                            cart, checkout and order management.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Bootstrap</span>
+                        </div>
+
+                        <span class="skill-status">Completed Project</span>
+                    </div>
+                </div>
+                <!-- PROJECT 02: SHOKHER GHOR -->
+                <div class="project-card" data-category="business">
+                    <div class="project-visual">🛍️</div>
+
+                    <div class="project-info">
+                        <span>ONLINE BUSINESS</span>
+                        <h3>Shokher Ghor</h3>
+
+                        <p>
+                            My online business journey, showcasing
+                            creativity and entrepreneurship.
+                        </p>
+                    </div>
+                </div>
+                <!-- PROJECT 03: CRAFTING -->
+                <div class="project-card" data-category="crafting">
+                    <div class="project-visual">🧵</div>
+
+                    <div class="project-info">
+                        <span>HANDMADE CREATIONS</span>
+                        <h3>Creative Crafting</h3>
+
+                        <p>
+                            A collection of my handmade creations
+                            and creative ideas.
+                        </p>
+                    </div>
+                </div>
+                <!-- PROJECT 04: PERSONAL PORTFOLIO -->
+                <div class="project-card" data-category="web">
+                    <div class="project-visual">💻</div>
+
+                    <div class="project-info">
+                        <span>WEB DEVELOPMENT</span>
+                        <h3>Personal Portfolio</h3>
+
+                        <p>
+                            My personal portfolio website, built
+                            while learning HTML and CSS.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- BUSINESS SHOWCASE -->
+        <section class="business-showcase section">
+            <div class="business-content">
+                <span class="section-subtitle">MY ENTREPRENEURIAL JOURNEY</span>
+                <h2>Meet Shokher Ghor</h2>
+                <p>
+                    Shokher Ghor is my online business, where I bring
+                    creativity and passion together. It is a part of my
+                    journey as a student and an entrepreneur.
+                </p>
+                <a href="https://www.facebook.com/sokherghor24"
+                target="_blank" class="primary-btn">
+                    Visit My Business
+                </a>
+            </div>
+            <div class="business-decoration">♡</div>
+        </section>
+     
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact section">
+
+            <div class="section-heading">
+                <span class="section-subtitle">GET IN TOUCH</span>
+                <h2>Contact Me</h2>
+                <p>Have a project or an opportunity? Let's connect!</p>
+            </div>
+
+            <div class="contact-container">
+
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone Number</h3>
+                    <p>01882709675</p>
+                    <a href="tel:+8801882709675">Call Me</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>WhatsApp</h3>
+                    <p>Let's chat on WhatsApp</p>
+                    <a href="https://wa.me/8801882709675"
+                    target="_blank">Message Me</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email Address</h3>
+                    <p>jan.nat1119018@gmail.com</p>
+                    <a href="mailto:jan.nat1119018@gmail.com">
+                        Send Email
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 Jannatul Ferdous.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
