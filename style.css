@@ -379,23 +379,64 @@ section {
 
 .education-item {
     display: grid;
-    grid-template-columns: 190px 1fr;
-    gap: 50px;
-    padding: 38px 25px;
+    grid-template-columns: 76px minmax(0, 1fr);
+    align-items: start;
+    gap: 28px;
+    padding: 32px 25px;
     border-bottom: 1px solid var(--border);
     transition: var(--transition);
 }
 
 .education-item:hover {
     background: var(--surface);
-    padding-left: 35px;
+    padding-left: 32px;
+}
+
+.education-icon {
+    width: 68px;
+    height: 68px;
+    min-width: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    color: var(--primary);
+    transition: var(--transition);
+}
+
+.education-icon svg {
+    width: 34px;
+    height: 34px;
+}
+
+.education-item:hover .education-icon {
+    background: var(--primary);
+    color: var(--bg);
+    transform: translateY(-3px);
+}
+
+.education-content {
+    min-width: 0;
 }
 
 .education-date {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 6px 11px;
+    background: var(--surface-soft);
+    color: var(--accent);
+    border-radius: 3px;
     font-size: 10px;
     font-weight: 700;
-    color: var(--accent);
-    letter-spacing: 1.5px;
+    letter-spacing: 1.4px;
+}
+
+.education-date.current {
+    background: var(--primary);
+    color: var(--bg);
 }
 
 .education-item h3 {
@@ -421,7 +462,7 @@ section {
 }
 .skills-section {
     padding-top: 80px;
-    padding-bottom: 110px;
+    padding-bottom: 35px;
 }
 
 .skills-grid {
@@ -468,7 +509,7 @@ section {
     font-weight: 700;
 }
 .work-section {
-    padding-top: 80px;
+    padding-top: 35px;
     padding-bottom: 120px;
 }
 
@@ -865,9 +906,26 @@ section {
     }
 
     .education-item {
-        grid-template-columns: 1fr;
-        gap: 15px;
-        padding: 30px 15px;
+        grid-template-columns: 58px minmax(0, 1fr);
+        gap: 16px;
+        padding: 25px 12px;
+    }
+
+    .education-icon {
+        width: 54px;
+        height: 54px;
+        min-width: 54px;
+        border-radius: 12px;
+    }
+
+    .education-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .education-date {
+        font-size: 9px;
+        letter-spacing: 1px;
     }
 
     .skills-grid {
@@ -979,4 +1037,465 @@ section {
         font-size: 8px;
     }
 
+}
+
+/* STEP 4 - PROJECT SHOWCASE */
+
+.lifelink-art {
+    min-height: 290px;
+    background: linear-gradient(135deg, #34483B, #657A68);
+    color: #F5F1E8;
+}
+
+.project-status {
+    margin-top: 22px;
+    font-size: 11px !important;
+    color: var(--muted);
+    border-left: 2px solid var(--accent);
+    padding-left: 12px;
+}
+
+.project-link {    display: inline-block;
+    margin-top: 18px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--accent);
+    color: var(--heading);
+    font-size: 12px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.project-link:hover {
+    color: var(--accent);
+    transform: translateX(4px);
+}
+
+.work-card {
+    height: 100%;
+}
+
+.work-info {
+    padding-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .lifelink-art {
+        min-height: 260px;
+    }
+}
+
+.electricity-art {
+    background: linear-gradient(135deg, #263C36, #6B896D);
+    color: #F5F1E8;
+}
+
+.glucose-art {
+    background: linear-gradient(135deg, #51465A, #A58A9C);
+    color: #FFF7F0;
+}
+
+.library-art {
+    background: linear-gradient(135deg, #34483B, #A58D6A);
+    color: #FFF9EF;
+}
+
+.snake-art {
+    background: linear-gradient(135deg, #293B2D, #77945D);
+    color: #F5F1E8;
+}
+
+.electricity-art,
+.glucose-art,
+.library-art,
+.snake-art {
+    min-height: 290px;
+}
+
+@media (max-width: 480px) {
+    .electricity-art,
+    .glucose-art,
+    .library-art,
+    .snake-art {
+        min-height: 260px;
+    }
+}
+
+/* =========================================================
+   CUSTOM PORTFOLIO UPDATES
+   Circular portrait, image-based project cards and compact
+   section spacing. Original cream/green/peach theme retained.
+   ========================================================= */
+
+/* Compact section spacing */
+.about-section {
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+.about-layout {
+    gap: 65px;
+    padding: 45px 0;
+}
+
+.identity-item {
+    padding: 25px 24px;
+}
+
+.education-section {
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+.education-item {
+    padding: 25px 20px;
+    gap: 35px;
+}
+
+.skills-section {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.skill-item {
+    padding: 28px;
+    min-height: 185px;
+}
+
+.skill-item h3 {
+    margin-top: 18px;
+}
+
+.skill-item p {
+    margin-bottom: 18px;
+}
+
+.work-section {
+    padding-top: 45px;
+    padding-bottom: 75px;
+}
+
+.work-grid {
+    gap: 40px 25px;
+}
+
+.work-info {
+    padding-top: 16px;
+    padding-bottom: 10px;
+}
+
+.work-info h3 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.business-section {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    gap: 50px;
+}
+
+.contact-section {
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+.contact-content {
+    padding: 45px 0;
+}
+
+/* Circular hero profile image */
+.photo-frame {
+    width: min(100%, 410px);
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    padding: 10px;
+    margin-inline: auto;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 50%;
+}
+
+/* Sokher Ghor logo image */
+.business-mark {
+    width: 240px;
+    height: 240px;
+    padding: 8px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.business-mark img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+/* Project images: works with HTML containing .project-image */
+.work-art {
+    min-height: 0;
+    height: 280px;
+    padding: 0;
+    border-radius: 3px;
+    display: block;
+    background: var(--surface-soft);
+}
+
+.work-art:has(.project-image) > :not(.project-image) {
+    display: none;
+}
+
+.work-art .project-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.work-card:hover .work-art .project-image {
+    transform: scale(1.045);
+}
+
+/* If an image has not yet been added, retain the original text artwork. */
+.work-art:not(:has(.project-image)) {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.ecommerce-art:not(:has(.project-image)) {
+    min-height: 340px;
+    height: 340px;
+}
+
+/* Reveal animation used by script.js */
+.reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+    .hero {
+        min-height: auto;
+        padding-top: 65px;
+        padding-bottom: 70px;
+    }
+
+    .photo-frame {
+        width: min(100%, 370px);
+    }
+
+    .about-layout {
+        gap: 40px;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 55px;
+        padding-bottom: 55px;
+        gap: 35px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 390px;
+    }
+
+    .photo-frame {
+        width: min(82vw, 350px);
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 0;
+    }
+
+    .education-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 22px 15px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .skill-item {
+        min-height: 170px;
+        padding: 22px;
+    }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .featured-work {
+        grid-column: auto;
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .work-art,
+    .ecommerce-art,
+    .lifelink-art,
+    .electricity-art,
+    .glucose-art,
+    .library-art,
+    .snake-art {
+        height: 260px;
+        min-height: 260px;
+    }
+
+    .business-section {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+        gap: 35px;
+    }
+
+    .business-mark {
+        width: 205px;
+        height: 205px;
+    }
+
+    .contact-section {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .contact-content {
+        padding: 35px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-wrap {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 13vw, 58px);
+        letter-spacing: -2px;
+    }
+
+    .hero-intro {
+        font-size: 14px;
+    }
+
+    .hero-actions {
+        gap: 18px;
+        margin-top: 25px;
+    }
+
+    .hero-meta {
+        margin-top: 30px;
+        gap: 13px;
+    }
+
+    .hero-meta span {
+        font-size: 8px;
+    }
+
+    .photo-frame {
+        width: min(82vw, 310px);
+    }
+
+    .photo-caption {
+        font-size: 8px;
+    }
+
+    .section-heading {
+        margin: 35px 0 28px;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .about-heading h2 {
+        font-size: 43px;
+    }
+
+    .about-story .large-text {
+        font-size: 21px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-item {
+        min-height: 0;
+        padding: 24px;
+    }
+
+    .work-art,
+    .ecommerce-art,
+    .lifelink-art,
+    .electricity-art,
+    .glucose-art,
+    .library-art,
+    .snake-art {
+        height: 220px;
+        min-height: 220px;
+    }
+
+    .work-info h3 {
+        font-size: 22px;
+    }
+
+    .business-content h2 {
+        font-size: 40px;
+    }
+
+    .contact-content h2 {
+        font-size: 42px;
+    }
+}
+.work-art {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 3px;
+}
+
+.work-art img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.work-card:hover .work-art img {
+    transform: scale(1.06);
+}
+
+@media (max-width: 768px) {
+    .work-art {
+        height: 230px;
+    }
 }
