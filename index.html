@@ -22,7 +22,12 @@
                 <li><a href="#work">Works</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <button id="themeToggle" class="theme-toggle" aria-label="Switch color theme">☾</button>
+            <button id="themeToggle" class="theme-toggle" aria-label="Switch color theme" aria-pressed="false" title="Toggle theme">☾</button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </nav>
     </header>
     <main>
@@ -320,7 +325,7 @@
     <footer class="site-footer">
         <a href="#home" class="logo">Jannatul<span>.</span></a>
         <p>Designed with creativity & built with curiosity.</p>
-        <span>© 2026 Jannatul Ferdous. All Rights Reserved.</span>
+        <span>© <span id="currentYear"></span> Jannatul Ferdous. All Rights Reserved.</span>
     </footer>
     <script src="script.js"></script>
 </body>
