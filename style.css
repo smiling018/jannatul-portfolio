@@ -666,6 +666,133 @@ nav ul a.active {
 .contact-card a:hover {
     background: #8e6b42;
 }
+
+/* ==========================
+   EDUCATION SECTION
+========================== */
+
+.education {
+    background: var(--bg);
+}
+
+.education-card {
+    max-width: 950px;
+    margin: 35px auto 0;
+    padding: 40px;
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+    transition: 0.35s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 45px rgba(65, 48, 30, 0.12);
+}
+
+.education-icon {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    display: grid;
+    place-items: center;
+    background: var(--cream);
+    border-radius: 18px;
+    font-size: 35px;
+}
+
+.education-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.education-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.education-label {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.education-year {
+    background: var(--cream);
+    color: var(--accent);
+    padding: 7px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.education-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.5;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.education-content h4 {
+    font-size: 16px;
+    color: var(--accent);
+    margin-bottom: 18px;
+}
+
+.education-content p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.education-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.education-info span {
+    background: var(--cream);
+    color: var(--dark);
+    padding: 9px 13px;
+    border-radius: 9px;
+    font-size: 12px;
+}
+@media (max-width: 600px) {
+    .education-card {
+        flex-direction: column;
+        padding: 25px 20px;
+        gap: 20px;
+    }
+    .education-icon {
+        width: 65px;
+        height: 65px;
+        min-width: 65px;
+        font-size: 30px;
+    }
+    .education-content h3 {
+        font-size: 21px;
+    }
+    .education-content h4 {
+        font-size: 14px;
+    }
+    .education-info {
+        flex-direction: column;
+    }
+    .education-info span {
+        width: 100%;
+    }
+}
 @media (max-width: 700px) {
     .contact-container {
         grid-template-columns: 1fr;
